@@ -64,7 +64,7 @@ count = 3  # 센서 개수
 my_name = "토드"
 print(my_name)
 
-# ? 실습 1
+# ? 실습 1 변수 만들고 출력하기
 
 # * 01
 temp = 25
@@ -74,12 +74,16 @@ print(temp)  # 25
 name = "센서A"
 print(name)  # 센서A
 
+# ? 실습 2 앞코드 수정하기
+
 # * 03
 temp = 25
 print(temp)  # 25
 temp = 30
 print(temp)  # 30
 # print(temperature)  # NameError: name 'temperature' is not defined
+
+# ? 실습 3 직접 변수 만들어 출력하기
 
 # * 04
 my_number = 7
@@ -89,11 +93,14 @@ print(my_number)  # 7
 mood = "happy"
 print(mood)  # happy
 
+# ? 실습 4 나이, 점수, 개수 변수로 표현
 # * 06
 age = 27
 label = "나이"
 print(label)  # 나이
 print(age)  # 27
+
+# ? 실습 5 변수 값 바꿔가며 추적하기
 
 # * 07
 x = 10
@@ -103,12 +110,16 @@ print(x)  # 15
 x = x * 2
 print(x)  # 30
 
+# ? 실습 6 두 변수 값 옮기고 바꾸기
+
 # * 08
 a = 100
 b = a
 a = 999
 print(a)  # 999
 print(b)  # 100
+
+# ? 실습 7 일부러 오류 내고 고치기
 
 # * 09
 print(temp)
@@ -119,17 +130,23 @@ score = 90
 print(score)  # 90
 # print(Score)  # 90
 
+# ? 실습 8 주석으로 변수 설명 달기
+
 # * 11
 temp = 25  # 온도(섭씨)
 count = 3  # 센서 개수
 # temp = 100
 print(temp)  # 100
 
+# ? 실습 9 값 예측 미니 퀴즈
+
 # * 12
 x = 5
 x = 10
 x = x + 1
 print(x)  # 11
+
+# ? 실습 10 정보 카드 만들기
 
 # * 13
 name = "센서A"
@@ -140,13 +157,16 @@ print(temp)  # 25
 print(check)  # 30
 print("센서A")
 
+# ? 실습 11 변수 이름 다듬기
+
 # * 14
-# a = 10, b = 3
-device_temp = 10
+# a = 25, b = 3
+device_temp = 25
 senseo_count = 3
 print(device_temp)
 print(senseo_count)
 
+# ? 실습 12 변수 한 줄 만들기 도전
 # * 15
 x, y, z = 1, 2, 3
 width, height = 4, 3
