@@ -94,6 +94,7 @@ mood = "happy"
 print(mood)  # happy
 
 # ? 실습 4 나이, 점수, 개수 변수로 표현
+
 # * 06
 age = 27
 label = "나이"
