@@ -1,22 +1,22 @@
-# # 삼중 따옴표 (여러줄 문자열)
-# notice = """설비 점검 안내
-#     1. 전원확인
-#     2. 센서점검"""
-# print(notice)
+# 삼중 따옴표 (여러줄 문자열)
+notice = """설비 점검 안내
+    1. 전원확인
+    2. 센서점검"""
+print(notice)
 
-# # 이스케이프 문자 (\n 줄바꿈, \t 탭)
-# message = "설비점검안내\n 1. 전원확인\n 2. 센서점검"
-# print(message)
-# tab_message = "설비점검안내\t 1. 전원확인\t 2. 센서점검"
-# print(tab_message)
+# 이스케이프 문자 (\n 줄바꿈, \t 탭)
+message = "설비점검안내\n 1. 전원확인\n 2. 센서점검"
+print(message)
+tab_message = "설비점검안내\t 1. 전원확인\t 2. 센서점검"
+print(tab_message)
 
-# # I'm Toad
-# sentenc = "I'm \"Toad"
-# print(sentenc)
+# I'm Toad
+sentenc = "I'm \"Toad"
+print(sentenc)
 
-# # a\b
-# a = "a\\b"
-# print(a)
+# a\b
+a = "a\\b"
+print(a)
 
 # ? 1. 여러 줄 문자열 만들기
 print("==========1번==========")
