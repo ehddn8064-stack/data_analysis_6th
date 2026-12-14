@@ -86,5 +86,4 @@ print("==========8번==========")
 split = 저장.split(",")
 joined = "".join(split)
 결과 = joined.lower().replace("1", "").replace("25.3", "")
-
 print(결과)
