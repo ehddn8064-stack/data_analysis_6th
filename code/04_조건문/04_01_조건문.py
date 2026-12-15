@@ -37,6 +37,16 @@ match status:
     case _:
         print("미등록")
 
+# 삼향연산자와 if문 비교
+temp = 85
+status = "위험" if temp > 80 else "정상"
+print(status)
+
+if temp > 80:
+    status = "위험"
+else:
+    status = "정상"
+
 # ? 1. 조건 하나로 나이 판정하기
 print("==========1번==========")
 나이 = int(input("나이를 입력하세요 :"))
