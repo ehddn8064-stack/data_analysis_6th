@@ -68,11 +68,11 @@ N = int(input("정수를 입력하세요 :"))
 for i in range(1, N + 1):
     print(i, end=" ")
 
-print("짝수")
+print("\n짝수")
 for i in range(2, N + 1, 2):
     print(i, end=" ")
-print("\n역순")
 
+print("\n역순")
 for i in range(N, 0, -1):
     print(i, end=" ")
 
