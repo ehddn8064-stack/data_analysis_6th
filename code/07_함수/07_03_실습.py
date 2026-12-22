@@ -57,7 +57,6 @@ added_normal = added - faults
 # * 추가 점검 이상 : 추가된 실제 이상 설비 / 추가된 정상 설비로 출력한다
 print(f"추가 점검 이상 : {sorted(added_faults)} / 정상 {sorted(added_normal)}")
 
-
 # ? 수정 후
 # ? 07_03 실습 1. 기존 풀이를 함수로 바꾸기
 readings = [
@@ -82,13 +81,20 @@ faults = {"PRESS-10", "PRESS-11", "PRESS-12"}  # 실제 이상 설비
 
 
 # * 기준값별 점검 대상 설비를 찾는 함수
-def get_targets(readings, limit):  # * 점검 대상 찾기
+def get_targets(readings, limit):  # * 점검 대상 찾기(측정 기록, 기준값)
     targets = set()  # * 점검 대상 설비를 저장할 빈 집합을 설정한다
-
     for equipment_id, vibration in readings:  # * 측정 기록에서 설비id, 진동값 찾고
         if abs(vibration) > limit:  # * 만약에 진동값의 절대값이 기준값을 초과 시
             targets.add(equipment_id)  # * 기준값 점검 대상 설비에 설비id를 추가
     return targets  # * 점검 대상을 반환
+
+
+# * 두 집합을 비교하는 함수
+def analyze(targets, faults):  # * 설비 분석(점검 대상 설비, 실제 이상 설비)
+    return (
+        targets & faults,
+        faults - targets,
+    )  # * 점검 대상 설비 & 실제 이상 설비, 점검 대상 설비 - 실제 이상설비
 
 
 # * 점검 대상[기준값]은 점검 대상 설비와 같은 변수로 저장
@@ -98,8 +104,11 @@ inspection_targets = {}  # * 점검 대상 딕셔너리
 for limit in [current_limit, new_limit]:
     targets = get_targets(
         readings, limit
-    )  # * 점검 대상은 점검 대상 찾기(측정 기록, 기준값)
+    )  # * 점검 대상 설비는 점검 대상 찾기(측정 기록, 기준값)
     inspection_targets[limit] = targets  # * 점검 대상[기준값]은 점검 대상 설비
+    detected, missed = analyze(
+        targets, faults
+    )  # * 발견한 설비, 놓친 설비는 설비 분석(점검 대상 설비, 실제 이상 설비)
     # * 기준값 : 기준값 점검 대상의 설비 개수 / 발견한 설비의 개수 / 놓친 설비id로 출력한다
     print(
         f"{limit:.2f} : 기준  점검 {len(targets)}대 / 발견 {len(targets & faults)}대 / 놓친 설비 {sorted(faults - targets)}"
